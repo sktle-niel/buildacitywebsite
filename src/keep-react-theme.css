@@ -1,0 +1,15 @@
+/*
+  Keep-React ships prebuilt Tailwind CSS that uses `@apply` with theme utilities
+  like `bg-metal-200`.
+
+  NOTE:
+  Tailwind v4 integration is currently failing on `bg-metal-200` extraction.
+  To unblock the app, we import keep-react theme CSS as-is without letting
+  Tailwind treat this file as a candidate source.
+
+  When the project is ready for a deeper integration, we can revisit a
+  proper Tailwind-aware import.
+*/
+
+@import "keep-react/css";
+

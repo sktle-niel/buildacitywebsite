@@ -1,14 +1,9 @@
-import React from 'react';
-import Header from './components/Header';
-import Hero from './components/Hero';
+import LandingPage from './pages/LandingPage';
 
 function App() {
-  return (
-    <div className="min-h-screen bg-white text-gray-900">
-      <Header />
-      <Hero />
-    </div>
-  );
+  return <LandingPage />;
 }
 
 export default App;
+
+
